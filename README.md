@@ -9,7 +9,7 @@
 ---
 
 ## 🛠️ 學習技能與工具
-- **程式語言**：Python、C
+- **程式語言**：C
 - **環境與工具**：Google Colab、GitHub Pages
 - **機器學習技術**：傳統時間序列分析（SARIMA）、遞迴神經網路（RNN / GRU / LSTM）
 
